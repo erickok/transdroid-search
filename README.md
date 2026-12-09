@@ -1,20 +1,11 @@
 transdroid-search
 =================
 
-Transdroid Torrent Search is an Android application that provides torrent search results to other Android apps by exposing `ContentProvider`s. Originally part of [Transdroid](https://www.transdroid.org/), it now supplies torrent links for 15+ public and private torrent sites to various torrent-related Android applications.
+> **Deprecated — no longer maintained.** This repository is archived. [Transdroid 3](https://github.com/erickok/transdroid) has search built in, using Torznab indexers (such as Jackett or Prowlarr), and does not use this app. Only Transdroid 2 and some older third-party apps relied on it. The last release, 4.3, stays available, but no fixes or site updates will follow.
 
-The latest .apk is available via [transdroid.org/latest-search](https://transdroid.org/latest-search) and code is available under the Lesser GPL v3 license.
+Transdroid Torrent Search is an Android application that provides torrent search results to other Android apps by exposing `ContentProvider`s. Originally part of [Transdroid](https://www.transdroid.org/), it supplied torrent links for 15+ public and private torrent sites to various torrent-related Android applications.
 
-<a href="https://transdroid.org/latest-search">
-    <img src="https://transdroid.org/images/getontransdroid.png"
-    alt="Get it on transdroid.org"
-    height="80">
-</a>
-<a href="https://f-droid.org/packages/org.transdroid.search/">
-    <img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-    alt="Get it on F-Droid"
-    height="80">
-</a>
+The last .apk (4.3) is available via [transdroid.org/latest-search](https://transdroid.org/latest-search) and code is available under the Lesser GPL v3 license.
 
 Usage
 =====
